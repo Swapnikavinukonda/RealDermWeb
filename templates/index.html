@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Lesion Interpretation System</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/css/style.css">
+
+</head>
+<body>
+
+<div class="app">
+
+    <!-- HEADER -->
+    <header class="header">
+        <h1>Lesion Interpretation System</h1>
+        <p>AI-powered Dermatological Analysis</p>
+    </header>
+
+    <!-- MAIN LAYOUT -->
+    <div class="grid">
+
+        <!-- LEFT PANEL -->
+        <div class="card upload-card">
+            <h3>Upload Scan</h3>
+            <input type="file" id="file-input">
+            <img id="main-img">
+        </div>
+
+        <!-- RIGHT PANEL -->
+        <div class="card result-card">
+
+            <h2 id="out-diag">---</h2>
+
+            <div class="metrics">
+                <div class="metric">
+                    <span>Confidence</span>
+                    <b id="out-conf">--%</b>
+                </div>
+
+                <div class="metric">
+                    <span>Quality</span>
+                    <b id="an-qual">--</b>
+                </div>
+            </div>
+
+            <div class="section">
+                <h4>Symptoms</h4>
+                <p id="out-symptoms">--</p>
+            </div>
+
+            <div class="section">
+                <h4>Spread Analysis</h4>
+                <p id="out-spread">--</p>
+                <p id="out-alert" class="alert"></p>
+            </div>
+
+            <div class="section">
+                <h4>Preventive Measures</h4>
+                <p id="out-proto">--</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="/static/js/script.js"></script>
+
+</body>
+</html>

@@ -12,6 +12,7 @@ fileIn.onchange = () => {
     .then(r => r.json())
     .then(data => {
         mainImg.src = data.img;
+        mainImg.style.display = 'block';
 
         document.getElementById('out-diag').innerText = data.diag;
         document.getElementById('out-conf').innerText = data.conf + "%";

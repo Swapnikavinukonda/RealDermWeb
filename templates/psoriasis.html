@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Psoriasis — Lesion Interpretation System</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="stylesheet" href="/static/css/disease.css">
+    <link rel="stylesheet" href="/static/css/navbar.css">
+    <link rel="stylesheet" href="/static/css/footer.css">
+    <link rel="stylesheet" href="/static/css/animations.css">
+</head>
+
+<body>
+
+    <div class="detail-page">
+
+        <!-- NAVBAR -->
+        <nav class="main-nav">
+            <a class="nav-brand" href="/">🧬 Lesion AI</a>
+            <button class="nav-toggle" id="nav-toggle"
+                aria-label="Menu"><span></span><span></span><span></span></button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="/" class="active">Home</a></li>
+                <li><a href="/disease/eczema">Eczema</a></li>
+                <li><a href="/disease/psoriasis">Psoriasis</a></li>
+                <li><a href="/disease/vitiligo">Vitiligo</a></li>
+                <li><a href="/disease/fungal">Fungal</a></li>
+            </ul>
+            <a href="/how-it-works" class="nav-cta-btn">How It Works</a>
+        </nav>
+
+
+        <!-- HERO -->
+        <div class="detail-hero psoriasis-hero">
+            <div class="hero-icon">🟠</div>
+            <div class="hero-badge psoriasis-badge">Autoimmune Condition</div>
+            <h1>Psoriasis</h1>
+            <p class="hero-sub">Chronic Autoimmune Skin Disorder — Accelerated Skin Cell Cycle</p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-num">2–3%</span>
+                    <span class="stat-label">Global Population</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-num">125M+</span>
+                    <span class="stat-label">People Worldwide</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-num">Lifelong</span>
+                    <span class="stat-label">Condition Type</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- CONTENT GRID -->
+        <div class="detail-grid">
+
+            <!-- OVERVIEW -->
+            <div class="detail-card full-width">
+                <h2>🔍 Overview</h2>
+                <p>Psoriasis is a chronic autoimmune condition that causes the rapid buildup of skin cells, leading to
+                    scaling on the skin's surface. Inflammation and redness around the scales is common. In normal skin,
+                    cells grow deep in the skin and slowly rise to the surface, eventually falling off — a cycle that
+                    takes about a month.</p>
+                <p>In psoriasis, this production process may occur in just a few days. Because of this, skin cells don't
+                    have time to fall off, causing them to pile up on the surface — resulting in the characteristic
+                    thick, silvery-white plaques.</p>
+            </div>
+
+            <!-- SYMPTOMS -->
+            <div class="detail-card">
+                <h2>🩺 Symptoms</h2>
+                <ul class="detail-list">
+                    <li>Red, raised, inflamed patches of skin</li>
+                    <li>Silvery-white scales on red patches</li>
+                    <li>Dry skin that may crack and bleed</li>
+                    <li>Soreness around patches</li>
+                    <li>Itching and burning sensations</li>
+                    <li>Thick, pitted nails</li>
+                    <li>Painful, swollen joints (in psoriatic arthritis)</li>
+                </ul>
+            </div>
+
+            <!-- TYPES -->
+            <div class="detail-card">
+                <h2>📋 Types of Psoriasis</h2>
+                <ul class="detail-list">
+                    <li><strong>Plaque Psoriasis</strong> — Most common; dry, raised plaques</li>
+                    <li><strong>Nail Psoriasis</strong> — Affects fingernails and toenails</li>
+                    <li><strong>Guttate Psoriasis</strong> — Small, water drop-shaped sores</li>
+                    <li><strong>Inverse Psoriasis</strong> — Affects skin folds; smooth red patches</li>
+                    <li><strong>Pustular Psoriasis</strong> — Pus-filled blisters</li>
+                    <li><strong>Erythrodermic Psoriasis</strong> — Severe form covering most of the body</li>
+                </ul>
+            </div>
+
+            <!-- CAUSES & TRIGGERS -->
+            <div class="detail-card">
+                <h2>⚠️ Causes & Triggers</h2>
+                <ul class="detail-list">
+                    <li>Overactive immune system (T cells attack skin cells)</li>
+                    <li>Genetic predisposition (family history)</li>
+                    <li>Stress and emotional trauma</li>
+                    <li>Infections (strep throat, skin infections)</li>
+                    <li>Smoking and heavy alcohol consumption</li>
+                    <li>Certain medications (lithium, beta blockers)</li>
+                    <li>Skin injuries (Koebner phenomenon)</li>
+                </ul>
+            </div>
+
+            <!-- TREATMENT -->
+            <div class="detail-card">
+                <h2>💊 Treatment Options</h2>
+                <div class="treatment-list">
+                    <div class="treatment-item">
+                        <span class="treat-icon">🧴</span>
+                        <div>
+                            <strong>Topical Treatments</strong>
+                            <p>Corticosteroids, vitamin D analogues, coal tar preparations</p>
+                        </div>
+                    </div>
+                    <div class="treatment-item">
+                        <span class="treat-icon">☀️</span>
+                        <div>
+                            <strong>Phototherapy</strong>
+                            <p>Controlled UV light exposure (UVB, PUVA therapy)</p>
+                        </div>
+                    </div>
+                    <div class="treatment-item">
+                        <span class="treat-icon">💊</span>
+                        <div>
+                            <strong>Systemic Medications</strong>
+                            <p>Methotrexate, cyclosporine for moderate-to-severe cases</p>
+                        </div>
+                    </div>
+                    <div class="treatment-item">
+                        <span class="treat-icon">🌡️</span>
+                        <div>
+                            <strong>Biologics</strong>
+                            <p>TNF inhibitors, IL-17 blockers for severe psoriasis</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PREVENTION -->
+            <div class="detail-card">
+                <h2>🛡️ Prevention Tips</h2>
+                <ul class="detail-list">
+                    <li>Moisturize skin regularly to prevent dryness</li>
+                    <li>Avoid smoking and limit alcohol</li>
+                    <li>Manage stress through relaxation techniques</li>
+                    <li>Avoid skin injuries and scratching</li>
+                    <li>Follow prescribed medication regimens</li>
+                    <li>Use gentle, fragrance-free products</li>
+                    <li>Get adequate sleep and maintain a healthy diet</li>
+                </ul>
+            </div>
+
+            <!-- WHEN TO SEE A DOCTOR -->
+            <div class="detail-card full-width alert-card">
+                <h2>🚨 When to See a Doctor</h2>
+                <div class="alert-grid">
+                    <div class="alert-item">Psoriasis covers large areas of the body</div>
+                    <div class="alert-item">Joint pain or swelling (may indicate psoriatic arthritis)</div>
+                    <div class="alert-item">Condition worsens despite home treatment</div>
+                    <div class="alert-item">Emotional distress from the appearance of skin</div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="detail-footer">
+            <a href="/" class="back-home-btn">← Back to AI Analyzer</a>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-body">
+            <div class="footer-brand">
+                <a class="footer-logo" href="/"><span class="footer-logo-icon">🧬</span>Lesion AI</a>
+                <p class="footer-tagline">AI-powered skin lesion analysis for education &amp; early detection.</p>
+                <p class="footer-disclaimer-inline">⚕️ <strong>Not a substitute for medical advice.</strong> Always
+                    consult a qualified dermatologist.</p>
+            </div>
+            <div>
+                <h4 class="footer-col-title">Pages</h4>
+                <ul class="footer-nav">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/how-it-works">How It Works</a></li>
+                    <li><a href="/disease/eczema">Eczema</a></li>
+                    <li><a href="/disease/psoriasis">Psoriasis</a></li>
+                    <li><a href="/disease/vitiligo">Vitiligo</a></li>
+                    <li><a href="/disease/fungal">Fungal Infection</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="footer-col-title">Privacy &amp; Security</h4>
+                <ul class="footer-nav">
+                    <li><a href="#">Images not stored permanently</a></li>
+                    <li><a href="#">No personal data collected</a></li>
+                    <li><a href="#">Local server processing only</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="footer-col-title">Stay Updated</h4>
+                <div class="footer-subscribe-form">
+                    <input class="footer-email-input" type="email" placeholder="Enter your email...">
+                    <button class="footer-subscribe-btn">Subscribe</button>
+                </div>
+                <p class="footer-subscribe-note">Get updates on AI skin analysis research.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="footer-copy">© 2026 Lesion Interpretation System. All rights reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#" id="open-tnc">Terms &amp; Conditions</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <div id="tnc-overlay" class="tnc-overlay" style="display:none;">
+        <div class="tnc-modal">
+            <div class="tnc-header">
+                <h2>📄 Terms &amp; Conditions</h2><button id="close-tnc" class="tnc-close">✕ Close</button>
+            </div>
+            <div class="tnc-body">
+                <h3>1. Purpose</h3>
+                <p>Educational and assistive purposes only.</p>
+                <h3>2. Medical Disclaimer</h3>
+                <p>⚠️ <strong>NOT a substitute for professional medical advice.</strong></p>
+                <h3>3. Data &amp; Privacy</h3>
+                <p>Images are <strong>not permanently stored</strong>. No personal data collected.</p>
+                <h3>4. Accuracy</h3>
+                <p>Always seek professional consultation for skin concerns.</p>
+                <p class="tnc-footer-note">Last updated: March 2026</p>
+            </div>
+        </div>
+    </div>
+    <script>
+        document.getElementById('open-tnc').addEventListener('click', function (e) { e.preventDefault(); document.getElementById('tnc-overlay').style.display = 'flex'; document.body.style.overflow = 'hidden'; });
+        document.getElementById('close-tnc').addEventListener('click', function () { document.getElementById('tnc-overlay').style.display = 'none'; document.body.style.overflow = ''; });
+        document.getElementById('tnc-overlay').addEventListener('click', function (e) { if (e.target === this) { this.style.display = 'none'; document.body.style.overflow = ''; } });
+    </script>
+
+    <script src="/static/js/animations.js"></script>
+</body>
+
+</html>

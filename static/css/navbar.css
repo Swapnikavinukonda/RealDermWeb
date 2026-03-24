@@ -1,0 +1,134 @@
+/* =============================================
+   NAVBAR — Nubien Style
+   ============================================= */
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    height: 64px;
+    background: rgba(0,0,0,0.85);
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 500;
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+}
+
+/* BRAND */
+.nav-brand {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #FFFFFF;
+    text-decoration: none;
+    letter-spacing: 0.3px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+    transition: opacity 0.2s;
+}
+.nav-brand:hover { opacity: 0.75; }
+
+/* LINKS */
+.nav-links {
+    list-style: none;
+    margin: 0; padding: 0;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.nav-links li a {
+    display: block;
+    padding: 6px 16px;
+    border-radius: 6px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: rgba(255,255,255,0.65);
+    text-decoration: none;
+    transition: background 0.15s, color 0.15s;
+}
+
+.nav-links li a:hover {
+    background: rgba(255,255,255,0.07);
+    color: #FFFFFF;
+}
+
+.nav-links li a.active {
+    color: #FFFFFF;
+    font-weight: 700;
+}
+
+/* Disease hover accents */
+.nav-links li a.nav-eczema:hover    { color: #f87171; }
+.nav-links li a.nav-psoriasis:hover { color: #fb923c; }
+.nav-links li a.nav-vitiligo:hover  { color: #a78bfa; }
+.nav-links li a.nav-fungal:hover    { color: #4ade80; }
+
+/* CTA BUTTON */
+.nav-cta-btn {
+    display: inline-block;
+    padding: 9px 22px;
+    border-radius: 8px;
+    background: #4F1AD6;
+    color: #FFFFFF;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.88rem;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+    box-shadow: 0 4px 18px rgba(79,26,214,0.4);
+}
+
+.nav-cta-btn:hover {
+    background: #5f2de0;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 24px rgba(79,26,214,0.55);
+}
+
+/* HAMBURGER */
+.nav-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    padding: 4px;
+    background: none;
+    border: none;
+}
+.nav-toggle span {
+    width: 22px; height: 2px;
+    background: rgba(255,255,255,0.7);
+    border-radius: 2px;
+    transition: transform 0.3s, opacity 0.3s;
+}
+
+/* OFFSET BODY for fixed nav */
+body { padding-top: 64px; }
+
+/* RESPONSIVE */
+@media (max-width: 860px) {
+    .main-nav { padding: 0 20px; }
+    .nav-toggle { display: flex; }
+    .nav-links {
+        display: none;
+        position: fixed;
+        top: 64px; left: 0; right: 0;
+        background: rgba(0,0,0,0.96);
+        border-bottom: 1px solid rgba(255,255,255,0.08);
+        flex-direction: column;
+        align-items: stretch;
+        padding: 12px 20px 16px;
+        gap: 2px;
+        backdrop-filter: blur(12px);
+    }
+    .nav-links.open { display: flex; }
+    .nav-links li a  { border-radius: 8px; padding: 10px 14px; font-size: 0.95rem; }
+    .nav-cta-btn { display: none; }
+}

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How It Works — Lesion Interpretation System</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="stylesheet" href="/static/css/disease.css">
+    <link rel="stylesheet" href="/static/css/navbar.css">
+    <link rel="stylesheet" href="/static/css/footer.css">
+    <link rel="stylesheet" href="/static/css/animations.css">
+</head>
+
+<body>
+
+    <div class="detail-page">
+
+        <!-- NAVBAR -->
+        <nav class="main-nav">
+            <a class="nav-brand" href="/">🧬 Lesion AI</a>
+            <button class="nav-toggle" id="nav-toggle"
+                aria-label="Menu"><span></span><span></span><span></span></button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="/" class="active">Home</a></li>
+                <li><a href="/disease/eczema">Eczema</a></li>
+                <li><a href="/disease/psoriasis">Psoriasis</a></li>
+                <li><a href="/disease/vitiligo">Vitiligo</a></li>
+                <li><a href="/disease/fungal">Fungal</a></li>
+            </ul>
+            <a href="/how-it-works" class="nav-cta-btn">How It Works</a>
+        </nav>
+
+
+        <!-- HERO -->
+        <div class="detail-hero">
+            <div class="hero-icon">⚙️</div>
+            <div class="hero-badge howit-badge">User Guide</div>
+            <h1>How It Works</h1>
+            <p class="hero-sub">A step-by-step guide to using the AI skin lesion analyzer</p>
+        </div>
+
+        <!-- STEPS SECTION -->
+        <div class="hiw-section">
+            <h2 class="hiw-section-title">🚀 Getting Started — 4 Simple Steps</h2>
+
+            <div class="steps-grid">
+
+                <div class="step-card">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">📸</div>
+                    <h3>Capture or Select an Image</h3>
+                    <p>Take a clear, well-lit photograph of the affected skin area. Ensure the image is in focus and the
+                        affected region fills most of the frame. Supported formats: JPG, PNG, JPEG.</p>
+                    <div class="step-tips">
+                        <span class="tip">✓ Good lighting</span>
+                        <span class="tip">✓ Close-up shot</span>
+                        <span class="tip">✓ Clear focus</span>
+                    </div>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">⬆️</div>
+                    <h3>Upload the Image</h3>
+                    <p>Click the <strong>"Upload Scan"</strong> button on the home page and select your skin image from
+                        device storage. The system will automatically begin analysis upon selection.</p>
+                    <div class="step-tips">
+                        <span class="tip">✓ Auto-analyzes on select</span>
+                        <span class="tip">✓ No submit needed</span>
+                    </div>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">🧠</div>
+                    <h3>AI Processing</h3>
+                    <p>The image is passed through a deep learning convolutional neural network (CNN) trained on
+                        thousands of dermatological images. The model classifies the condition and extracts clinical
+                        metrics.</p>
+                    <div class="step-tips">
+                        <span class="tip">✓ CNN-based analysis</span>
+                        <span class="tip">✓ Image quality check</span>
+                        <span class="tip">✓ Spread analysis</span>
+                    </div>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">04</div>
+                    <div class="step-icon">📊</div>
+                    <h3>Review Results</h3>
+                    <p>The dashboard displays a diagnosis, confidence score, image quality rating, spread analysis,
+                        symptoms, and preventive care recommendations in real time.</p>
+                    <div class="step-tips">
+                        <span class="tip">✓ Instant results</span>
+                        <span class="tip">✓ Clinical info</span>
+                        <span class="tip">✓ Risk alerts</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- WHAT IS ANALYZED -->
+        <div class="hiw-section alt-section">
+            <h2 class="hiw-section-title">🔬 What the AI Analyzes</h2>
+            <div class="analysis-grid">
+
+                <div class="analysis-card">
+                    <span class="analysis-icon">🎯</span>
+                    <h4>Diagnosis</h4>
+                    <p>Classifies the skin condition into one of 5 categories: Eczema, Psoriasis, Fungal Infection,
+                        Vitiligo, or Normal Skin using a trained Keras/TensorFlow model.</p>
+                </div>
+
+                <div class="analysis-card">
+                    <span class="analysis-icon">📈</span>
+                    <h4>Confidence Score</h4>
+                    <p>Shows how confident the AI model is in its prediction, expressed as a percentage. Higher
+                        confidence indicates a stronger match with training patterns.</p>
+                </div>
+
+                <div class="analysis-card">
+                    <span class="analysis-icon">💡</span>
+                    <h4>Image Quality</h4>
+                    <p>Evaluates the brightness and clarity of the uploaded image. "Optimal" quality ensures more
+                        reliable predictions; "Sub-optimal" may affect accuracy.</p>
+                </div>
+
+                <div class="analysis-card">
+                    <span class="analysis-icon">📐</span>
+                    <h4>Spread Analysis</h4>
+                    <p>Uses pixel thresholding to estimate the percentage of the image area affected by the skin
+                        condition, and categorizes it as Low, Moderate, or High spread.</p>
+                </div>
+
+                <div class="analysis-card">
+                    <span class="analysis-icon">🩺</span>
+                    <h4>Symptoms</h4>
+                    <p>Provides clinical descriptions of the detected condition's typical symptoms to help the user
+                        understand what to look for and expect.</p>
+                </div>
+
+                <div class="analysis-card">
+                    <span class="analysis-icon">🛡️</span>
+                    <h4>Preventive Measures</h4>
+                    <p>Suggests immediate care steps and preventive protocols based on the detected condition to manage
+                        symptoms before consulting a dermatologist.</p>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- TIPS FOR BEST RESULTS -->
+        <div class="hiw-section">
+            <h2 class="hiw-section-title">📷 Tips for Best Results</h2>
+            <div class="tips-grid">
+                <div class="tip-row">
+                    <span class="tip-do">✓</span>
+                    <div>
+                        <strong>Do</strong>
+                        <p>Use natural daylight or bright indoor lighting</p>
+                    </div>
+                </div>
+                <div class="tip-row">
+                    <span class="tip-dont">✗</span>
+                    <div>
+                        <strong>Don't</strong>
+                        <p>Upload blurry, dark, or heavily filtered images</p>
+                    </div>
+                </div>
+                <div class="tip-row">
+                    <span class="tip-do">✓</span>
+                    <div>
+                        <strong>Do</strong>
+                        <p>Centre the affected area within the frame</p>
+                    </div>
+                </div>
+                <div class="tip-row">
+                    <span class="tip-dont">✗</span>
+                    <div>
+                        <strong>Don't</strong>
+                        <p>Apply cream or cover the area before taking the photo</p>
+                    </div>
+                </div>
+                <div class="tip-row">
+                    <span class="tip-do">✓</span>
+                    <div>
+                        <strong>Do</strong>
+                        <p>Take the photo at a close distance (15–30 cm)</p>
+                    </div>
+                </div>
+                <div class="tip-row">
+                    <span class="tip-dont">✗</span>
+                    <div>
+                        <strong>Don't</strong>
+                        <p>Rely solely on AI output — always consult a dermatologist</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- DISCLAIMER BANNER -->
+        <div class="disclaimer-banner">
+            <span class="disc-icon">⚕️</span>
+            <div>
+                <strong>Medical Disclaimer</strong>
+                <p>This system is designed for educational and assistive purposes only. Results are not a substitute for
+                    professional dermatological advice. Always consult a qualified doctor for proper diagnosis and
+                    treatment.</p>
+            </div>
+        </div>
+
+        <div class="detail-footer">
+            <a href="/" class="back-home-btn">← Back to AI Analyzer</a>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-body">
+            <div class="footer-brand">
+                <a class="footer-logo" href="/"><span class="footer-logo-icon">🧬</span>Lesion AI</a>
+                <p class="footer-tagline">AI-powered skin lesion analysis for education &amp; early detection.</p>
+                <p class="footer-disclaimer-inline">⚕️ <strong>Not a substitute for medical advice.</strong> Always
+                    consult a qualified dermatologist.</p>
+            </div>
+            <div>
+                <h4 class="footer-col-title">Pages</h4>
+                <ul class="footer-nav">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/how-it-works">How It Works</a></li>
+                    <li><a href="/disease/eczema">Eczema</a></li>
+                    <li><a href="/disease/psoriasis">Psoriasis</a></li>
+                    <li><a href="/disease/vitiligo">Vitiligo</a></li>
+                    <li><a href="/disease/fungal">Fungal Infection</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="footer-col-title">Privacy &amp; Security</h4>
+                <ul class="footer-nav">
+                    <li><a href="#">Images not stored permanently</a></li>
+                    <li><a href="#">No personal data collected</a></li>
+                    <li><a href="#">Local server processing only</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="footer-col-title">Stay Updated</h4>
+                <div class="footer-subscribe-form">
+                    <input class="footer-email-input" type="email" placeholder="Enter your email...">
+                    <button class="footer-subscribe-btn">Subscribe</button>
+                </div>
+                <p class="footer-subscribe-note">Get updates on AI skin analysis research.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="footer-copy">© 2026 Lesion Interpretation System. All rights reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#" id="open-tnc">Terms &amp; Conditions</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/static/js/animations.js"></script>
+</body>
+
+</html>

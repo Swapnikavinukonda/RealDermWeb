@@ -115,5 +115,25 @@ def analyze():
 
     return jsonify({**data, "img": f"/static/uploads/{os.path.basename(path)}"})
 
+@app.route('/how-it-works')
+def how_it_works():
+    return render_template('how-it-works.html')
+
+@app.route('/disease/eczema')
+def disease_eczema():
+    return render_template('eczema.html')
+
+@app.route('/disease/psoriasis')
+def disease_psoriasis():
+    return render_template('psoriasis.html')
+
+@app.route('/disease/vitiligo')
+def disease_vitiligo():
+    return render_template('vitiligo.html')
+
+@app.route('/disease/fungal')
+def disease_fungal():
+    return render_template('fungal.html')
+
 if __name__ == '__main__':
     app.run(debug=True, port=5000)

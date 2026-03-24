@@ -1,0 +1,241 @@
+/* =============================================
+   HERO.CSS — Nubien-Style Hero Section
+   Colors: #4F1AD6 purple / #0080FF blue / #FFFFFF / #000000
+   Font: DM Sans Bold Italic
+   ============================================= */
+
+/* ---- BODY BASE ---- */
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #000000;
+    color: #FFFFFF;
+    margin: 0;
+}
+
+/* ═══════════════════════════════════
+   HERO SECTION
+═══════════════════════════════════ */
+.hero-section {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 0 20px 0;
+    background: #000000;
+}
+
+/* PURPLE GLOW (left-center) */
+.hero-glow-purple {
+    position: absolute;
+    bottom: -80px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 900px;
+    height: 500px;
+    border-radius: 50%;
+    background: radial-gradient(ellipse at center,
+        rgba(79,26,214,0.55) 0%,
+        rgba(79,26,214,0.25) 40%,
+        transparent 70%
+    );
+    filter: blur(40px);
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* BLUE GLOW (right side) */
+.hero-glow-blue {
+    position: absolute;
+    bottom: -60px;
+    right: 15%;
+    width: 500px;
+    height: 400px;
+    border-radius: 50%;
+    background: radial-gradient(ellipse at center,
+        rgba(0,128,255,0.35) 0%,
+        transparent 70%
+    );
+    filter: blur(50px);
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* INNER CONTENT */
+.hero-content {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    max-width: 820px;
+    padding-top: 80px;
+}
+
+/* BADGE */
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(79,26,214,0.25);
+    border: 1px solid rgba(79,26,214,0.55);
+    border-radius: 30px;
+    padding: 6px 16px 6px 6px;
+    margin-bottom: 28px;
+    font-size: 0.85rem;
+    color: rgba(255,255,255,0.85);
+    animation: fadeIn 0.6s ease both;
+}
+
+.badge-year {
+    background: #4F1AD6;
+    color: #fff;
+    padding: 2px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.badge-text {
+    font-weight: 500;
+    letter-spacing: 0.3px;
+}
+
+/* HEADLINE */
+.hero-title {
+    font-family: 'DM Sans', sans-serif;
+    font-size: clamp(2.6rem, 6vw, 5rem);
+    font-weight: 700;
+    line-height: 1.1;
+    color: #FFFFFF;
+    margin: 0 0 22px;
+    animation: fadeUp 0.8s ease 0.1s both;
+    letter-spacing: -1px;
+}
+
+.hero-title em {
+    font-style: italic;
+    background: linear-gradient(90deg, #FFFFFF 0%, rgba(255,255,255,0.7) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* SUBTITLE */
+.hero-sub {
+    font-size: 1rem;
+    color: rgba(255,255,255,0.55);
+    line-height: 1.75;
+    margin: 0 0 38px;
+    animation: fadeUp 0.8s ease 0.22s both;
+}
+
+/* BUTTONS */
+.hero-btns {
+    display: flex;
+    gap: 14px;
+    justify-content: center;
+    flex-wrap: wrap;
+    animation: fadeUp 0.8s ease 0.34s both;
+}
+
+.hero-btn-outline {
+    display: inline-block;
+    padding: 13px 30px;
+    border-radius: 30px;
+    border: 1.5px solid rgba(255,255,255,0.35);
+    color: #FFFFFF;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 700;
+    text-decoration: none;
+    background: rgba(255,255,255,0.06);
+    backdrop-filter: blur(8px);
+    transition: background 0.25s, border-color 0.25s, transform 0.2s;
+}
+
+.hero-btn-outline:hover {
+    background: rgba(255,255,255,0.12);
+    border-color: rgba(255,255,255,0.6);
+    transform: translateY(-2px);
+}
+
+.hero-btn-ghost {
+    display: inline-block;
+    padding: 13px 30px;
+    border-radius: 30px;
+    border: 1.5px solid rgba(79,26,214,0.5);
+    color: rgba(255,255,255,0.85);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 700;
+    text-decoration: none;
+    background: rgba(79,26,214,0.15);
+    backdrop-filter: blur(8px);
+    transition: background 0.25s, border-color 0.25s, transform 0.2s;
+}
+
+.hero-btn-ghost:hover {
+    background: rgba(79,26,214,0.3);
+    border-color: rgba(79,26,214,0.8);
+    transform: translateY(-2px);
+}
+
+/* TRUST STRIP */
+.trust-strip {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 24px 20px 40px;
+    margin-top: 48px;
+    border-top: 1px solid rgba(255,255,255,0.07);
+    width: 100%;
+    animation: fadeIn 1s ease 0.6s both;
+}
+
+.trust-strip span {
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: rgba(255,255,255,0.22);
+    text-transform: uppercase;
+}
+
+.trust-dot {
+    color: rgba(255,255,255,0.15) !important;
+    letter-spacing: 0 !important;
+    font-size: 1rem !important;
+}
+
+/* ═══════════════════════════════════
+   ANALYZER SECTION
+═══════════════════════════════════ */
+.analyzer-section {
+    background: #000000;
+    padding: 0 0 20px;
+}
+
+.analyzer-label {
+    text-align: center;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.25);
+    padding: 24px 0 8px;
+}
+
+/* ═══════════════════════════════════
+   RESPONSIVE
+═══════════════════════════════════ */
+@media (max-width: 640px) {
+    .hero-title { font-size: 2.2rem; letter-spacing: -0.5px; }
+    .hero-sub { font-size: 0.9rem; }
+    .hero-btns { flex-direction: column; align-items: center; }
+    .hero-btn-outline, .hero-btn-ghost { width: 240px; text-align: center; }
+}

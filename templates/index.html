@@ -1,73 +1,318 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<title>Lesion Interpretation System</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesion AI — AI-Powered Skin Analysis</title>
+    <meta name="description"
+        content="AI-powered preliminary skin lesion analysis using deep learning. Upload your skin image for instant analysis of Eczema, Psoriasis, Vitiligo, and Fungal Infections.">
 
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/static/css/style.css">
-
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400;1,9..40,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/navbar.css">
+    <link rel="stylesheet" href="/static/css/hero.css">
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="stylesheet" href="/static/css/footer.css">
+    <link rel="stylesheet" href="/static/css/animations.css">
 </head>
+
 <body>
 
-<div class="app">
+    <!-- ═══════════════════════════════════════
+     NAVBAR
+═══════════════════════════════════════ -->
+    <nav class="main-nav">
+        <a class="nav-brand" href="/">🧬 Lesion AI</a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="/" class="active">Home</a></li>
+            <li><a href="/disease/eczema">Eczema</a></li>
+            <li><a href="/disease/psoriasis">Psoriasis</a></li>
+            <li><a href="/disease/vitiligo">Vitiligo</a></li>
+            <li><a href="/disease/fungal">Fungal</a></li>
+        </ul>
+        <a href="/how-it-works" class="nav-cta-btn">How It Works</a>
+    </nav>
 
-    <!-- HEADER -->
-    <header class="header">
-        <h1>Lesion Interpretation System</h1>
-        <p>AI-powered Dermatological Analysis</p>
-    </header>
+    <!-- ═══════════════════════════════════════
+     HERO SECTION
+═══════════════════════════════════════ -->
+    <section class="hero-section">
 
-    <!-- MAIN LAYOUT -->
-    <div class="grid">
+        <!-- Glows -->
+        <div class="hero-glow-purple"></div>
+        <div class="hero-glow-blue"></div>
 
-        <!-- LEFT PANEL -->
-        <div class="card upload-card">
-            <h3>Upload Scan</h3>
-            <input type="file" id="file-input">
-            <img id="main-img">
+        <div class="hero-content">
+
+            <!-- Badge -->
+            <div class="hero-badge">
+                <span class="badge-year">2026</span>
+                <span class="badge-text">Next-Gen AI Dermatology</span>
+            </div>
+
+            <!-- Headline -->
+            <h1 class="hero-title">
+                AI-Powered Skin Analysis<br>
+                <em>Redefining Diagnosis.</em>
+            </h1>
+
+            <!-- Subtitle -->
+            <p class="hero-sub">
+                Upload a skin image and receive instant preliminary analysis<br>
+                powered by deep learning — built for education and early detection.
+            </p>
+
+            <!-- CTA Buttons -->
+            <div class="hero-btns">
+                <a href="/how-it-works" class="hero-btn-outline">How It Works</a>
+                <a href="#analyzer" class="hero-btn-ghost">What is Lesion AI?</a>
+            </div>
+
         </div>
 
-        <!-- RIGHT PANEL -->
-        <div class="card result-card">
+        <!-- Trust strip -->
+        <div class="trust-strip">
+            <span>DEEP LEARNING</span>
+            <span class="trust-dot">·</span>
+            <span>TENSORFLOW</span>
+            <span class="trust-dot">·</span>
+            <span>SKIN ANALYSIS</span>
+            <span class="trust-dot">·</span>
+            <span>DERMATOLOGY AI</span>
+            <span class="trust-dot">·</span>
+            <span>OPEN RESEARCH</span>
+        </div>
 
-            <h2 id="out-diag">---</h2>
+    </section>
 
-            <div class="metrics">
-                <div class="metric">
-                    <span>Confidence</span>
-                    <b id="out-conf">--%</b>
+    <!-- ═══════════════════════════════════════
+     ANALYZER SECTION — Nubien Services Style
+═══════════════════════════════════════ -->
+    <section id="analyzer" class="analyzer-section">
+
+        <!-- Top purple glow -->
+        <div class="svc-glow"></div>
+
+        <!-- Section header -->
+        <div class="svc-header">
+            <div class="svc-badge">
+                <span>🧠</span> AI Analysis
+            </div>
+            <p class="svc-sub">Upload a clear skin image and receive instant preliminary analysis — confidence score,
+                symptom report, and prevention tips.</p>
+            <a href="/how-it-works" class="svc-cta">How It Works &rarr;</a>
+        </div>
+
+        <!-- Service Cards -->
+        <div class="svc-grid">
+
+            <!-- UPLOAD CARD -->
+            <div class="svc-card upload-card">
+                <div class="svc-card-top">
+                    <div class="svc-icon-ring">📤</div>
+                    <span class="svc-arrow">↗</span>
+                </div>
+                <h3 class="svc-card-title">Upload Image</h3>
+                <p class="svc-card-sub">Skin Scan Input</p>
+                <p class="svc-card-desc">Select a clear, well-lit photo of the affected skin area. Supported formats:
+                    JPG, PNG, JPEG.</p>
+                <div class="svc-card-media">
+                    <input type="file" id="file-input">
+                    <img id="main-img" style="display:none;">
+                </div>
+            </div>
+
+            <!-- RESULT CARD -->
+            <div class="svc-card result-card">
+                <div class="svc-card-top">
+                    <div class="svc-icon-ring">🔬</div>
+                    <span class="svc-arrow">↗</span>
+                </div>
+                <h3 class="svc-card-title" id="out-diag">Awaiting Analysis</h3>
+                <p class="svc-card-sub">Diagnosis Result</p>
+
+                <div class="svc-metrics">
+                    <div class="svc-metric">
+                        <span class="svc-metric-label">Confidence</span>
+                        <b id="out-conf">--%</b>
+                    </div>
+                    <div class="svc-metric">
+                        <span class="svc-metric-label">Quality</span>
+                        <b id="an-qual">--</b>
+                    </div>
                 </div>
 
-                <div class="metric">
-                    <span>Quality</span>
-                    <b id="an-qual">--</b>
+                <div class="svc-result-rows">
+                    <div class="svc-result-row">
+                        <span class="svc-row-label">Symptoms</span>
+                        <p id="out-symptoms">--</p>
+                    </div>
+                    <div class="svc-result-row">
+                        <span class="svc-row-label">Spread Analysis</span>
+                        <p id="out-spread">--</p>
+                        <p id="out-alert" class="alert"></p>
+                    </div>
+                    <div class="svc-result-row">
+                        <span class="svc-row-label">Prevention</span>
+                        <p id="out-proto">--</p>
+                    </div>
                 </div>
-            </div>
-
-            <div class="section">
-                <h4>Symptoms</h4>
-                <p id="out-symptoms">--</p>
-            </div>
-
-            <div class="section">
-                <h4>Spread Analysis</h4>
-                <p id="out-spread">--</p>
-                <p id="out-alert" class="alert"></p>
-            </div>
-
-            <div class="section">
-                <h4>Preventive Measures</h4>
-                <p id="out-proto">--</p>
             </div>
 
         </div>
+    </section>
 
+
+    <!-- ═══════════════════════════════════════
+     DISEASE CARDS SECTION
+═══════════════════════════════════════ -->
+    <div class="disease-section">
+        <h2 class="disease-section-title">Know Your Skin Condition</h2>
+        <p class="disease-section-sub">Learn about the skin conditions our AI can detect and what they mean for you.</p>
+
+        <div class="disease-grid">
+
+            <!-- Eczema (featured) -->
+            <div class="disease-card eczema featured">
+                <div class="dc-icon-ring">🩹</div>
+                <h3 class="dc-title">Eczema</h3>
+                <p class="dc-sub">Atopic Dermatitis</p>
+                <p class="disease-desc">A chronic inflammatory skin condition causing intense itching, redness, and dry
+                    scaly patches triggered by allergens or stress.</p>
+                <div class="dc-tags">
+                    <span>Itching</span><span>Dry Skin</span><span>Redness</span>
+                    <span>Inflammation</span><span>Allergens</span><span>Cracked Skin</span>
+                </div>
+                <a href="/disease/eczema" class="dc-btn">Read More &rarr;</a>
+            </div>
+
+            <!-- Psoriasis -->
+            <div class="disease-card psoriasis">
+                <div class="dc-icon-ring">🔬</div>
+                <h3 class="dc-title">Psoriasis</h3>
+                <p class="dc-sub">Autoimmune Condition</p>
+                <p class="disease-desc">An autoimmune disorder accelerating skin cell turnover, forming thick silvery
+                    scales and red inflamed patches on the skin surface.</p>
+                <div class="dc-tags">
+                    <span>Scaly Patches</span><span>Redness</span><span>Plaques</span>
+                    <span>Silver Flakes</span><span>Stress</span><span>Joints</span>
+                </div>
+                <a href="/disease/psoriasis" class="dc-btn">Read More &rarr;</a>
+            </div>
+
+            <!-- Vitiligo -->
+            <div class="disease-card vitiligo">
+                <div class="dc-icon-ring">🌗</div>
+                <h3 class="dc-title">Vitiligo</h3>
+                <p class="dc-sub">Pigmentation Loss</p>
+                <p class="disease-desc">A condition where the immune system destroys melanocytes, causing irregular
+                    white patches to develop across the skin over time.</p>
+                <div class="dc-tags">
+                    <span>White Patches</span><span>Depigmentation</span><span>Immune</span>
+                    <span>UV Sensitivity</span><span>Hereditary</span><span>Phototherapy</span>
+                </div>
+                <a href="/disease/vitiligo" class="dc-btn">Read More &rarr;</a>
+            </div>
+
+            <!-- Fungal -->
+            <div class="disease-card fungal">
+                <div class="dc-icon-ring">🍄</div>
+                <h3 class="dc-title">Fungal</h3>
+                <p class="dc-sub">Tinea Infection</p>
+                <p class="disease-desc">Caused by dermatophyte fungi feeding on keratin, producing ring-shaped rashes,
+                    intense itching, and redness. Highly contagious.</p>
+                <div class="dc-tags">
+                    <span>Ring Rash</span><span>Itching</span><span>Contagious</span>
+                    <span>Moisture</span><span>Antifungal</span><span>Tinea</span>
+                </div>
+                <a href="/disease/fungal" class="dc-btn">Read More &rarr;</a>
+            </div>
+
+        </div>
     </div>
 
-</div>
+    <!-- FOOTER -->
+    <footer class="site-footer">
+            <div class="footer-body">
+                <div class="footer-brand">
+                    <a class="footer-logo" href="/"><span class="footer-logo-icon">🧬</span>Lesion AI</a>
+                    <p class="footer-tagline">AI-powered skin lesion analysis for education &amp; early detection.</p>
+                    <p class="footer-disclaimer-inline">⚕️ <strong>This AI tool is only for guidance and should not
+                            replace
+                            a doctor’s opinion.</strong>Always check with a qualified dermatologist.</p>
+                </div>
+                <div>
+                    <h4 class="footer-col-title">Pages</h4>
+                    <ul class="footer-nav">
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/how-it-works">How It Works</a></li>
+                        <li><a href="/disease/eczema">Eczema</a></li>
+                        <li><a href="/disease/psoriasis">Psoriasis</a></li>
+                        <li><a href="/disease/vitiligo">Vitiligo</a></li>
+                        <li><a href="/disease/fungal">Fungal Infection</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-col-title">Privacy &amp; Security</h4>
+                    <ul class="footer-nav">
+                        <li><a href="#">Images not stored permanently</a></li>
+                        <li><a href="#">No personal data collected</a></li>
+                        <li><a href="#">Local server processing only</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-col-title">Stay Updated</h4>
+                    <div class="footer-subscribe-form">
+                        <input class="footer-email-input" type="email" placeholder="Enter your email...">
+                        <button class="footer-subscribe-btn">Subscribe</button>
+                    </div>
+                    <p class="footer-subscribe-note">Get updates on AI skin analysis research.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copy">© 2026 Lesion Interpretation System. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#" id="open-tnc">Terms &amp; Conditions</a>
+                    <a href="#">Privacy Policy</a>
+                </div>
+            </div>
+        </footer>
 
-<script src="/static/js/script.js"></script>
+        <!-- TERMS & CONDITIONS POPUP -->
+        <div id="tnc-overlay" class="tnc-overlay" style="display:none;">
+            <div class="tnc-modal">
+                <div class="tnc-header">
+                    <h2>📄 Terms &amp; Conditions</h2>
+                    <button id="close-tnc" class="tnc-close">✕ Close</button>
+                </div>
+                <div class="tnc-body">
+                    <h3>1. Purpose</h3>
+                    <p>Educational and assistive purposes only, using deep learning models.</p>
+                    <h3>2. Medical Disclaimer</h3>
+                    <p>⚠️ <strong>This AI tool is only for guidance and should not replace a doctor’s opinion.</strong>
+                        Always check with a qualified dermatologist.</p>
+                    <h3>3. Data &amp; Privacy</h3>
+                    <p>Images are processed in real-time and <strong>not permanently stored</strong>. No personal data
+                        is
+                        collected.</p>
+                    <h3>4. Accuracy</h3>
+                    <p>AI models have inherent limitations. Always seek professional consultation.</p>
+                    <p class="tnc-footer-note">Last updated: March 2026</p>
+                </div>
+            </div>
+        </div>
+
+        <script src="/static/js/script.js"></script>
+        <script src="/static/js/animations.js"></script>
+        <script>
+            document.getElementById('open-tnc').addEventListener('click', function (e) { e.preventDefault(); document.getElementById('tnc-overlay').style.display = 'flex'; document.body.style.overflow = 'hidden'; });
+            document.getElementById('close-tnc').addEventListener('click', function () { document.getElementById('tnc-overlay').style.display = 'none'; document.body.style.overflow = ''; });
+            document.getElementById('tnc-overlay').addEventListener('click', function (e) { if (e.target === this) { this.style.display = 'none'; document.body.style.overflow = ''; } });
+        </script>
 
 </body>
+
 </html>

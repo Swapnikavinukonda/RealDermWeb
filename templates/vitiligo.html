@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vitiligo — Lesion Interpretation System</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="stylesheet" href="/static/css/disease.css">
+    <link rel="stylesheet" href="/static/css/navbar.css">
+    <link rel="stylesheet" href="/static/css/footer.css">
+    <link rel="stylesheet" href="/static/css/animations.css">
+</head>
+
+<body>
+
+    <div class="detail-page">
+
+        <!-- NAVBAR -->
+        <nav class="main-nav">
+            <a class="nav-brand" href="/">🧬 Lesion AI</a>
+            <button class="nav-toggle" id="nav-toggle"
+                aria-label="Menu"><span></span><span></span><span></span></button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="/" class="active">Home</a></li>
+                <li><a href="/disease/eczema">Eczema</a></li>
+                <li><a href="/disease/psoriasis">Psoriasis</a></li>
+                <li><a href="/disease/vitiligo">Vitiligo</a></li>
+                <li><a href="/disease/fungal">Fungal</a></li>
+            </ul>
+            <a href="/how-it-works" class="nav-cta-btn">How It Works</a>
+        </nav>
+
+
+        <!-- HERO -->
+        <div class="detail-hero vitiligo-hero">
+            <div class="hero-icon">⚪</div>
+            <div class="hero-badge vitiligo-badge">Pigmentation Disorder</div>
+            <h1>Vitiligo</h1>
+            <p class="hero-sub">Loss of Skin Pigmentation — Melanocyte Destruction</p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-num">0.5–2%</span>
+                    <span class="stat-label">Global Population</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-num">50M+</span>
+                    <span class="stat-label">People Worldwide</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-num">Any Age</span>
+                    <span class="stat-label">Can Develop At</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- CONTENT GRID -->
+        <div class="detail-grid">
+
+            <!-- OVERVIEW -->
+            <div class="detail-card full-width">
+                <h2>🔍 Overview</h2>
+                <p>Vitiligo is a long-lasting condition where pale, white patches develop on the skin due to the loss of
+                    melanin — the pigment responsible for skin color. It occurs when melanocytes (the cells that produce
+                    melanin) die or stop functioning, leaving patches of skin lighter or completely depigmented.</p>
+                <p>Vitiligo affects people of all skin types, but is more noticeable on darker skin tones. While it is
+                    not painful or contagious, it can cause significant emotional and psychological impact, especially
+                    in visible areas. Research suggests it is an autoimmune disorder where the immune system attacks and
+                    destroys melanocytes.</p>
+            </div>
+
+            <!-- SYMPTOMS -->
+            <div class="detail-card">
+                <h2>🩺 Symptoms</h2>
+                <ul class="detail-list">
+                    <li>Patchy loss of skin color (depigmentation)</li>
+                    <li>Premature whitening of hair (scalp, eyebrows, lashes)</li>
+                    <li>Loss of color in the mucous membranes</li>
+                    <li>White or pale patches at the inner ear</li>
+                    <li>Patches commonly on face, hands, feet, arms</li>
+                    <li>Patches may merge and spread over time</li>
+                    <li>Increased sensitivity to sunburn in affected areas</li>
+                </ul>
+            </div>
+
+            <!-- TYPES -->
+            <div class="detail-card">
+                <h2>📋 Types of Vitiligo</h2>
+                <ul class="detail-list">
+                    <li><strong>Generalized Vitiligo</strong> — Most common; patches on many body parts</li>
+                    <li><strong>Segmental Vitiligo</strong> — Affects one side of the body; often stable</li>
+                    <li><strong>Focal Vitiligo</strong> — Isolated patches in a specific area</li>
+                    <li><strong>Universal Vitiligo</strong> — More than 80% of skin is depigmented</li>
+                    <li><strong>Acrofacial Vitiligo</strong> — Face, hands, and feet affected</li>
+                    <li><strong>Mucosal Vitiligo</strong> — Affects mucous membranes</li>
+                </ul>
+            </div>
+
+            <!-- CAUSES & RISK FACTORS -->
+            <div class="detail-card">
+                <h2>⚠️ Causes & Risk Factors</h2>
+                <ul class="detail-list">
+                    <li>Autoimmune attack on melanocytes</li>
+                    <li>Family history of vitiligo</li>
+                    <li>Associated autoimmune conditions (thyroid disease, type 1 diabetes)</li>
+                    <li>Stress or physical trauma to the skin</li>
+                    <li>Exposure to certain industrial chemicals</li>
+                    <li>Sunburn triggering loss of pigmentation</li>
+                    <li>Oxidative stress in skin cells</li>
+                </ul>
+            </div>
+
+            <!-- TREATMENT -->
+            <div class="detail-card">
+                <h2>💊 Treatment Options</h2>
+                <div class="treatment-list">
+                    <div class="treatment-item">
+                        <span class="treat-icon">🧴</span>
+                        <div>
+                            <strong>Topical Corticosteroids</strong>
+                            <p>May help restore some color in early-stage patches</p>
+                        </div>
+                    </div>
+                    <div class="treatment-item">
+                        <span class="treat-icon">☀️</span>
+                        <div>
+                            <strong>Phototherapy (NB-UVB)</strong>
+                            <p>Narrow-band UVB is the most effective treatment for widespread vitiligo</p>
+                        </div>
+                    </div>
+                    <div class="treatment-item">
+                        <span class="treat-icon">🔬</span>
+                        <div>
+                            <strong>Surgical Options</strong>
+                            <p>Skin grafting and melanocyte transplants for stable vitiligo</p>
+                        </div>
+                    </div>
+                    <div class="treatment-item">
+                        <span class="treat-icon">🌡️</span>
+                        <div>
+                            <strong>JAK Inhibitors (Ruxolitinib)</strong>
+                            <p>New FDA-approved topical treatment for repigmentation</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PREVENTION -->
+            <div class="detail-card">
+                <h2>🛡️ Living With Vitiligo</h2>
+                <ul class="detail-list">
+                    <li>Apply SPF 50+ broad-spectrum sunscreen daily</li>
+                    <li>Wear protective clothing in sun exposure</li>
+                    <li>Use camouflage cosmetics if desired</li>
+                    <li>Join support groups to manage emotional impact</li>
+                    <li>Monitor associated autoimmune conditions</li>
+                    <li>Avoid skin trauma and sunburn</li>
+                    <li>Maintain a well-balanced healthy diet</li>
+                </ul>
+            </div>
+
+            <!-- WHEN TO SEE A DOCTOR -->
+            <div class="detail-card full-width alert-card">
+                <h2>🚨 When to See a Doctor</h2>
+                <div class="alert-grid">
+                    <div class="alert-item">Rapid spreading of white patches</div>
+                    <div class="alert-item">Patches appear on face or highly visible areas</div>
+                    <div class="alert-item">Associated hair whitening or vision changes</div>
+                    <div class="alert-item">Emotional distress affecting daily life</div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="detail-footer">
+            <a href="/" class="back-home-btn">← Back to AI Analyzer</a>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-body">
+            <div class="footer-brand">
+                <a class="footer-logo" href="/"><span class="footer-logo-icon">🧬</span>Lesion AI</a>
+                <p class="footer-tagline">AI-powered skin lesion analysis for education &amp; early detection.</p>
+                <p class="footer-disclaimer-inline">⚕️ <strong>Not a substitute for medical advice.</strong> Always
+                    consult a qualified dermatologist.</p>
+            </div>
+            <div>
+                <h4 class="footer-col-title">Pages</h4>
+                <ul class="footer-nav">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/how-it-works">How It Works</a></li>
+                    <li><a href="/disease/eczema">Eczema</a></li>
+                    <li><a href="/disease/psoriasis">Psoriasis</a></li>
+                    <li><a href="/disease/vitiligo">Vitiligo</a></li>
+                    <li><a href="/disease/fungal">Fungal Infection</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="footer-col-title">Privacy &amp; Security</h4>
+                <ul class="footer-nav">
+                    <li><a href="#">Images not stored permanently</a></li>
+                    <li><a href="#">No personal data collected</a></li>
+                    <li><a href="#">Local server processing only</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="footer-col-title">Stay Updated</h4>
+                <div class="footer-subscribe-form">
+                    <input class="footer-email-input" type="email" placeholder="Enter your email...">
+                    <button class="footer-subscribe-btn">Subscribe</button>
+                </div>
+                <p class="footer-subscribe-note">Get updates on AI skin analysis research.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="footer-copy">© 2026 Lesion Interpretation System. All rights reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#" id="open-tnc">Terms &amp; Conditions</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <div id="tnc-overlay" class="tnc-overlay" style="display:none;">
+        <div class="tnc-modal">
+            <div class="tnc-header">
+                <h2>📄 Terms &amp; Conditions</h2><button id="close-tnc" class="tnc-close">✕ Close</button>
+            </div>
+            <div class="tnc-body">
+                <h3>1. Purpose</h3>
+                <p>Educational and assistive purposes only.</p>
+                <h3>2. Medical Disclaimer</h3>
+                <p>⚠️ <strong>NOT a substitute for professional medical advice.</strong></p>
+                <h3>3. Data &amp; Privacy</h3>
+                <p>Images are <strong>not permanently stored</strong>. No personal data collected.</p>
+                <h3>4. Accuracy</h3>
+                <p>Always seek professional consultation for skin concerns.</p>
+                <p class="tnc-footer-note">Last updated: March 2026</p>
+            </div>
+        </div>
+    </div>
+    <script>
+        document.getElementById('open-tnc').addEventListener('click', function (e) { e.preventDefault(); document.getElementById('tnc-overlay').style.display = 'flex'; document.body.style.overflow = 'hidden'; });
+        document.getElementById('close-tnc').addEventListener('click', function () { document.getElementById('tnc-overlay').style.display = 'none'; document.body.style.overflow = ''; });
+        document.getElementById('tnc-overlay').addEventListener('click', function (e) { if (e.target === this) { this.style.display = 'none'; document.body.style.overflow = ''; } });
+    </script>
+
+    <script src="/static/js/animations.js"></script>
+</body>
+
+</html>

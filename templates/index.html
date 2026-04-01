@@ -16,6 +16,8 @@
     <link rel="stylesheet" href="/static/css/style.css">
     <link rel="stylesheet" href="/static/css/footer.css">
     <link rel="stylesheet" href="/static/css/animations.css">
+    <!-- Three.js for shader animation -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 </head>
 
 <body>
@@ -40,6 +42,9 @@
      HERO SECTION
 ═══════════════════════════════════════ -->
     <section class="hero-section">
+
+        <!-- Shader Animation Canvas (full-bleed background) -->
+        <div id="shader-canvas-container" class="shader-canvas"></div>
 
         <!-- Glows -->
         <div class="hero-glow-purple"></div>
@@ -307,6 +312,7 @@
 
         <script src="/static/js/script.js"></script>
         <script src="/static/js/animations.js"></script>
+        <script src="/static/js/shader-animation.js"></script>
         <script>
             document.getElementById('open-tnc').addEventListener('click', function (e) { e.preventDefault(); document.getElementById('tnc-overlay').style.display = 'flex'; document.body.style.overflow = 'hidden'; });
             document.getElementById('close-tnc').addEventListener('click', function () { document.getElementById('tnc-overlay').style.display = 'none'; document.body.style.overflow = ''; });
